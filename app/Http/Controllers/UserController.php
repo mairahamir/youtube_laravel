@@ -6,7 +6,7 @@ use Illuminate\Http\Request;
 
 class UserController extends Controller
 {
-    // public function index($name){
-    //     return view('home',compact('name'));
-    // }
+    public function index($name){
+        return view('home',compact('name'));
+    }
 }

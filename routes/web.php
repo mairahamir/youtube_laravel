@@ -13,4 +13,4 @@ use App\Http\Controllers\UserController;
 // });
 
 
-// Route::get('/home/{name}',[UserController::class,'index']);
+Route::get('/home/{name}',[UserController::class,'index']);
